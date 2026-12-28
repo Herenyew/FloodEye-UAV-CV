@@ -2,7 +2,7 @@
 data/*
 !data/data_links.md
 checkpoints/
-outputs/
+
 *.pt
 *.pth
 *.safetensors
