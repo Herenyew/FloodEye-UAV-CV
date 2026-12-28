@@ -1,0 +1,18 @@
+# Heavy assets & model weights
+data/*
+!data/data_links.md
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.tif
+*.tiff
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+venv/
