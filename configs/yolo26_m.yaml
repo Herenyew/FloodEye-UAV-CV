@@ -1,0 +1,8 @@
+model_weights: "yolo26m.pt"
+data_yaml: "/content/data/drain_debris/data.yaml"
+imgsz: 640
+epochs: 50
+batch: 16
+freeze: 10
+project: "/content/drive/MyDrive/FloodEye-UAV/checkpoints"
+name: "yolo26m"
