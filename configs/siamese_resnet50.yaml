@@ -1,0 +1,7 @@
+img_size: 256
+batch_size: 16     # Fits comfortably on L4/T4
+epochs: 20
+lr: 1.0e-4
+data_root: "/content/data/Sen1Floods11_CD"
+save_dir: "/content/drive/MyDrive/FloodEye-UAV/checkpoints/siamese"
+morph_kernel: 3
