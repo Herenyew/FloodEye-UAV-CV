@@ -1,0 +1,9 @@
+model_name: "nvidia/mit-b4"
+num_classes: 10
+img_size: 512
+batch_size: 8      # Use 8 on A100, 4 on L4
+epochs: 25
+lr: 6.0e-5
+weight_decay: 0.01
+data_root: "/content/data/FloodNet"
+save_dir: "/content/drive/MyDrive/FloodEye-UAV/checkpoints/segformer"
